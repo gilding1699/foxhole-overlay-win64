@@ -1,0 +1,19 @@
+{
+  "overlay": "Foxhole",
+  "version": "v3.8.5",
+  "buildId": "7af8b82b",
+  "renderer": "DirectX11_12_External",
+  "streamProof": true,
+  "visuals": {
+    "box2D": true,
+    "skeleton": true,
+    "healthBar": true,
+    "lootMaxDist": 350.0
+  },
+  "assist": {
+    "enabled": true,
+    "fovRadius": 45.0,
+    "smoothFactor": 6.5,
+    "hotkey": "VK_XBUTTON2"
+  }
+}
